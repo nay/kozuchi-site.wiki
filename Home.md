@@ -6,5 +6,6 @@
 * 利用している jekyll-whiteglass テーマが利用している jekyll-archives を GitHub Pages がサポートしていないため、jekyll ブランチのコードを使って TravisCI でビルドしてソースを master に入れる方法をとっています。(
  https://github.com/yous/whiteglass/issues/18#issuecomment-354937565 )
 
-# 開発環境の作り方
+# ローカル開発環境の作り方
 
+* clone する
