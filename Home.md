@@ -13,3 +13,9 @@
 * Ruby とか gemset を必要に応じて設定。
 * gem install bundler
 * bundle
+
+# 作業の仕方
+
+> bundle exec jekyll serve
+
+でビルドしてサーバを立ち上げると http://localhost:4000/ で確認できる
