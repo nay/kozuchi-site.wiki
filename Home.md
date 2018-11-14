@@ -9,3 +9,7 @@
 # ローカル開発環境の作り方
 
 * clone する
+* jekyll ブランチをチェックアウト
+* Ruby とか gemset を必要に応じて設定。
+* gem install bundler
+* bundle
